@@ -1,0 +1,43 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 400px;
+    background-color: whitesmoke;
+
+}
+.container{
+    padding: 50px;
+}
+.data-entry-row{
+    display: inline-flex;
+    gap: 8px;
+    height: 45px;
+    
+
+    
+}
+input{
+    border: 1px solid gainsboro;
+    border-radius: 5px;
+    width: 170px;
+    outline: none;
+}
+button{
+    width: 55px;
+    border-radius: 5px;
+    border: none;
+    background-color: steelblue;
+    color: white;
+}
+ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    text-align: left;
+}
+.completed {
+    text-decoration: line-through;
+    color: #888;
+}
